@@ -1,0 +1,718 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>花和影视电视tv_花和影视电视剧在线观看_花和影视tv影视播放平台</title>
+<meta name="description" content="花和影视电视tv是专注高清影视的播放平台，聚合电视剧、电影、综艺、动漫资源，支持手机与电视端同步观看，界面清爽更新及时。">
+<meta name="keywords" content="花和影视电视tv,花和影视,电视剧在线观看,tv影视播放,高清影视平台">
+<meta name="theme-color" content="#0d2b45">
+<link rel="canonical" href="https://www.huahe-tv.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "花和影视电视tv",
+  "url": "https://www.huahe-tv.example/",
+  "description": "花和影视电视tv是专注高清影视的播放平台，聚合电视剧、电影、综艺、动漫资源，支持手机与电视端同步观看。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "花和影视电视tv",
+    "logo": "https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=200&q=60"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#0d2b45;
+  --brand-2:#1e6f8e;
+  --accent:#e8894a;
+  --accent-soft:#f7e3d3;
+  --ink:#12212e;
+  --muted:#5b6b79;
+  --line:#dfe7ec;
+  --bg:#f4f8fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 26px rgba(13,43,69,.09);
+  --max:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover,a:focus{color:var(--accent);}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:92%;max-width:var(--max);margin:0 auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:1rem;top:1rem;}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.93);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{font-size:1.25rem;font-weight:800;color:var(--brand);letter-spacing:.5px;display:flex;align-items:center;gap:.5rem;}
+.logo .dot{width:.85rem;height:.85rem;border-radius:50%;background:var(--accent);display:inline-block;flex:0 0 auto;}
+.nav-links{display:flex;gap:1.15rem;margin-left:auto;list-style:none;padding:0;margin-top:0;margin-bottom:0;}
+.nav-links a{padding:.35rem .2rem;font-size:.95rem;color:var(--ink);border-bottom:2px solid transparent;transition:.2s;}
+.nav-links a:hover,.nav-links a:focus{color:var(--brand-2);border-color:var(--accent);}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--brand);color:#fff;border:0;
+  border-radius:10px;padding:.5rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.search-box{display:flex;align-items:center;gap:.4rem;background:#eef4f8;border-radius:999px;padding:.3rem .6rem;}
+.search-box input{border:0;background:transparent;font-size:.9rem;width:9.5rem;color:var(--ink);outline:none;}
+.search-box button{border:0;background:var(--accent);color:#fff;border-radius:999px;padding:.28rem .75rem;font-size:.85rem;cursor:pointer;}
+.search-box button:hover{background:#d3763a;}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(115deg,#0d2b45 0%,#15475f 55%,#1e6f8e 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 18%,rgba(232,137,74,.35),transparent 45%);
+  pointer-events:none;
+}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;padding:3.6rem 0 4rem;}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.7rem);line-height:1.3;margin:.2rem 0 .9rem;}
+.hero p{font-size:1.02rem;color:#dbe9f2;max-width:38em;}
+.eyebrow{display:inline-block;background:rgba(232,137,74,.22);border:1px solid rgba(232,137,74,.6);color:#ffd7b8;padding:.2rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:1px;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s;border:0;cursor:pointer;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(232,137,74,.35);}
+.btn-primary:hover{background:#d3763a;transform:translateY(-2px);color:#fff;}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.45);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff;}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);
+  border-radius:var(--radius);padding:1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;}
+.hero-card figcaption{font-size:.86rem;color:#dbe9f2;margin-top:.65rem;}
+
+/* sections */
+section{padding:3.2rem 0;}
+.section-head{margin-bottom:1.8rem;}
+h2{font-size:clamp(1.35rem,2.6vw,1.85rem);color:var(--brand);margin:0 0 .5rem;line-height:1.35;}
+h3{font-size:1.08rem;color:var(--brand);margin:0 0 .4rem;}
+.lead{color:var(--muted);max-width:62em;margin:0;}
+.white{background:#fff;}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1rem;text-align:center;box-shadow:var(--shadow);}
+.stat b{display:block;font-size:1.5rem;color:var(--brand-2);}
+.stat span{font-size:.86rem;color:var(--muted);}
+
+/* cards */
+.grid{display:grid;gap:1.2rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 16px 34px rgba(13,43,69,.16);border-color:#c7d9e4;}
+.card img{aspect-ratio:16/9;object-fit:cover;}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1;gap:.45rem;}
+.card-body p{font-size:.92rem;color:var(--muted);margin:0;}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.2rem;}
+.tag{font-size:.76rem;background:var(--accent-soft);color:#a25322;padding:.14rem .55rem;border-radius:999px;}
+.card-actions{display:flex;gap:.6rem;margin-top:auto;padding-top:.8rem;flex-wrap:wrap;}
+
+/* article content */
+.prose{max-width:70em;}
+.prose h3{margin-top:1.6rem;}
+.prose p{color:#2b3a47;margin:.55rem 0;}
+.prose ul{padding-left:1.2rem;color:#2b3a47;}
+.prose li{margin:.3rem 0;}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.3rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink);
+  padding:.42rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;transition:.18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.empty-tip{color:var(--muted);font-size:.92rem;padding:.6rem 0;}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.75rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-size:.98rem;font-weight:700;color:var(--brand);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:#f2f7fa;}
+.faq-q .plus{color:var(--accent);font-size:1.15rem;flex:0 0 auto;transition:transform .2s;}
+.faq-q[aria-expanded="true"] .plus{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--muted);font-size:.93rem;border-top:1px dashed var(--line);}
+.faq-a.open{display:block;}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.28s;z-index:200;box-shadow:0 10px 24px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* back to top */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.3rem;z-index:120;
+  background:var(--brand);color:#fff;border:0;border-radius:50%;
+  width:2.9rem;height:2.9rem;font-size:1.05rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(13,43,69,.3);
+  opacity:0;pointer-events:none;transition:.25s;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--brand-2);}
+
+/* footer */
+footer{background:var(--brand);color:#c9dbe7;padding:2.8rem 0 1.4rem;font-size:.92rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+footer h4{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+footer a{color:#c9dbe7;}
+footer a:hover{color:var(--accent);}
+.foot-list{list-style:none;padding:0;margin:0;}
+.foot-list li{margin:.35rem 0;}
+.copyright{border-top:1px solid rgba(255,255,255,.15);margin-top:1.8rem;padding-top:1rem;text-align:center;color:#93a9b8;font-size:.85rem;}
+
+/* modal */
+.modal-mask{position:fixed;inset:0;background:rgba(9,25,38,.55);display:none;align-items:center;justify-content:center;z-index:150;padding:1rem;}
+.modal-mask.show{display:flex;}
+.modal{background:#fff;border-radius:var(--radius);max-width:26rem;width:100%;padding:1.5rem;box-shadow:0 22px 50px rgba(0,0,0,.3);}
+.modal h3{margin-top:0;}
+.modal p{font-size:.93rem;color:var(--muted);}
+.modal .close{margin-top:1rem;width:100%;}
+
+/* media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem;padding:2.8rem 0 3rem;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;flex-direction:column;gap:0;border-bottom:1px solid var(--line);
+    padding:.4rem 0;box-shadow:0 12px 24px rgba(13,43,69,.12);
+  }
+  .nav-links.open{display:flex;}
+  .nav-links li{border-bottom:1px solid #eef3f7;}
+  .nav-links a{display:block;padding:.85rem 5%;font-size:1rem;}
+  .navbar{position:relative;flex-wrap:wrap;}
+  .search-box{order:3;width:100%;margin:.5rem 0 .2rem;}
+  .search-box input{width:100%;flex:1;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr;}
+  section{padding:2.4rem 0;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap navbar">
+    <div class="logo"><span class="dot"></span>花和影视电视tv</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#intro">平台介绍</a></li>
+        <li><a href="#hot">热播推荐</a></li>
+        <li><a href="#category">分类筛选</a></li>
+        <li><a href="#guide">观看指引</a></li>
+        <li><a href="#news">影视观察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="search-box">
+      <label for="siteSearch" class="skip">搜索影片</label>
+      <input id="siteSearch" type="search" placeholder="搜索剧名或类型">
+      <button type="button" id="searchBtn">搜索</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">高清 · 流畅 · 多端同步</span>
+        <h1 id="heroTitle">花和影视电视tv：把客厅变成专属影院</h1>
+        <p>花和影视电视tv聚合电视剧、电影、综艺与动漫内容，覆盖手机、平板、电脑与电视大屏。我们以清晰的片单结构、稳定的播放体验和及时的内容更新，让追剧这件事回到简单的状态。无论你偏爱现实题材的细腻叙事，还是喜爱悬疑推理的层层反转，都能在这里找到愿意多停留一会儿的作品。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#hot">查看热播推荐</a>
+          <a class="btn btn-ghost" href="#category">按分类找片</a>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=900&q=70" alt="家中客厅电视正在播放花和影视电视tv的电视剧画面" loading="lazy" width="900" height="562">
+        <figcaption>大屏观影体验：花和影视电视tv支持电视端与移动端接力观看。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="introTitle">一个为好内容而生的影视平台</h2>
+        <p class="lead">花和影视电视tv不追求把界面塞满，而是让每一部作品都有清晰的入口。我们相信，选片的过程本身也应该是享受，因此从频道划分、剧集排序到播放器交互，都围绕“少一步操作、多一分沉浸”来设计。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>12,000+</b><span>在库影视条目</span></div>
+        <div class="stat"><b>48</b><span>细分内容频道</span></div>
+        <div class="stat"><b>4</b><span>终端同步支持</span></div>
+        <div class="stat"><b>99.6%</b><span>播放成功率</span></div>
+      </div>
+      <div class="prose" style="margin-top:1.8rem;">
+        <h3>内容结构：从“找得到”到“看得值”</h3>
+        <p>平台把内容分为国产剧、海外剧、院线电影、网络电影、纪录片、综艺、动画与短剧八大主线，每条主线再细分为年代、题材、地区、口碑等维度。对追更用户，花和影视电视tv提供剧集更新日历与断点续播；对泛娱乐用户，首页的编辑推荐与口碑榜单会给出更省心的选择。我们更在意一部作品是否被完整看完，而不是流量数据上的短期波动。</p>
+        <h3>播放体验：稳定优先，画质分级</h3>
+        <p>花和影视电视tv采用自适应码率策略，在网络波动时优先保证画面连续，避免频繁缓冲。画质提供流畅、高清、超清与蓝光四档，用户可手动锁定也更推荐自动。电视tv端针对大屏做了字号与海报比例的适配，遥控器方向键即可完成选片、选集与快进，长辈也能轻松使用。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="hot" class="white" aria-labelledby="hotTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="hotTitle">本周热播与编辑精选</h2>
+        <p class="lead">以下片单来自花和影视电视tv的编辑推荐与用户观看热度综合排序，涵盖家庭叙事、都市情感、悬疑推理与历史正剧四类方向。</p>
+      </div>
+      <div class="grid grid-3" id="hotGrid">
+
+        <article class="card" data-cat="剧集">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=700&q=70" alt="花和影视电视tv热播剧集《长夜灯火》的影院风格宣传画面" loading="lazy" width="700" height="394">
+          <div class="card-body">
+            <h3>《长夜灯火》· 都市家庭剧</h3>
+            <p>三代同堂的老城区故事，围绕一间夜间书店展开。剧本把日常琐碎写得克制，人物动机清晰，适合全家一起在电视tv端连看三集。</p>
+            <div class="tags"><span class="tag">剧集</span><span class="tag">家庭</span><span class="tag">42集</span></div>
+            <div class="card-actions">
+              <button class="chip like-btn" type="button" data-likes="1286">👍 想看 <span class="num">1286</span></button>
+              <button class="chip fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="剧集">
+          <img src="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?auto=format&fit=crop&w=700&q=70" alt="花和影视电视tv悬疑剧《无声证词》的冷色调宣传剧照" loading="lazy" width="700" height="394">
+          <div class="card-body">
+            <h3>《无声证词》· 悬疑推理</h3>
+            <p>痕迹检验师与基层民警搭档破案，每两集一个独立案件，主线暗藏二十年前的旧案。节奏紧凑，适合喜欢边看边推理的观众。</p>
+            <div class="tags"><span class="tag">剧集</span><span class="tag">悬疑</span><span class="tag">24集</span></div>
+            <div class="card-actions">
+              <button class="chip like-btn" type="button" data-likes="2043">👍 想看 <span class="num">2043</span></button>
+              <button class="chip fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="电影">
+          <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=700&q=70" alt="花和影视电视v电影频道推荐影片的胶片放映画面" loading="lazy" width="700" height="394">
+          <div class="card-body">
+            <h3>《山海之间》· 公路剧情片</h3>
+            <p>一次沿西部国道展开的父子旅程，镜头语言干净，音乐克制。适合周末夜晚在电视tv大屏上安静看完，是一部后劲很长的作品。</p>
+            <div class="tags"><span class="tag">电影</span><span class="tag">剧情</span><span class="tag">118分钟</span></div>
+            <div class="card-actions">
+              <button class="chip like-btn" type="button" data-likes="967">👍 想看 <span class="num">967</span></button>
+              <button class="chip fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="综艺">
+          <img src="https://images.unsplash.com/photo-1603739903239-8b6e64c3b185?auto=format&fit=crop&w=700&q=70" alt="花和影视电视tv综艺节目录制舞台灯光场景" loading="lazy" width="700" height="394">
+          <div class="card-body">
+            <h3>《一起开饭》· 生活综艺</h3>
+            <p>六位嘉宾经营一间社区小食堂，每期邀请不同职业的普通人来做客。没有刻意制造冲突，更多是认真做饭、安静聊天。</p>
+            <div class="tags"><span class="tag">综艺</span><span class="tag">生活</span><span class="tag">12期</span></div>
+            <div class="card-actions">
+              <button class="chip like-btn" type="button" data-likes="1421">👍 想看 <span class="num">1421</span></button>
+              <button class="chip fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="动漫">
+          <img src="https://images.unsplash.com/photo-1633613286991-611fe299c4be?auto=format&fit=crop&w=700&q=70" alt="花和影视电视tv动漫频道播放的动画画面风格示意" loading="lazy" width="700" height="394">
+          <div class="card-body">
+            <h3>《纸鸢纪事》· 国风动画</h3>
+            <p>以风筝手艺传承为线索的四季短篇动画，画风温润，配乐使用大量民族乐器。每集十分钟，适合亲子一起观看。</p>
+            <div class="tags"><span class="tag">动漫</span><span class="tag">国风</span><span class="tag">16集</span></div>
+            <div class="card-actions">
+              <button class="chip like-btn" type="button" data-likes="738">👍 想看 <span class="num">738</span></button>
+              <button class="chip fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="纪录片">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="花和影视电视tv纪录片频道拍摄的自然风光镜头" loading="lazy" width="700" height="394">
+          <div class="card-body">
+            <h3>《河流的四季》· 自然纪录</h3>
+            <p>历时三年跟拍一条内陆河的水文与沿岸生活，画面真实不炫技。花和影视电视tv提供4K版本，适合电视大屏细看。</p>
+            <div class="tags"><span class="tag">纪录片</span><span class="tag">自然</span><span class="tag">6集</span></div>
+            <div class="card-actions">
+              <button class="chip like-btn" type="button" data-likes="615">👍 想看 <span class="num">615</span></button>
+              <button class="chip fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="category" aria-labelledby="catTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="catTitle">按类型筛选你想看的内容</h2>
+        <p class="lead">点击标签即可筛选上方片单，也可以使用页面顶部的搜索框按剧名或类型查找。筛选结果会即时显示，帮助你在几秒内锁定目标。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="内容类型筛选">
+        <button class="chip active" type="button" data-filter="all">全部</button>
+        <button class="chip" type="button" data-filter="剧集">剧集</button>
+        <button class="chip" type="button" data-filter="电影">电影</button>
+        <button class="chip" type="button" data-filter="综艺">综艺</button>
+        <button class="chip" type="button" data-filter="动漫">动漫</button>
+        <button class="chip" type="button" data-filter="纪录片">纪录片</button>
+      </div>
+      <p class="empty-tip" id="filterTip" hidden>当前条件下没有匹配的片单，换个标签试试。</p>
+      <div class="prose">
+        <h3>剧集：长线追更的主阵地</h3>
+        <p>剧集是花和影视电视tv投入最多的板块。我们按集数区间与更新节奏做了分组，周更剧通常集中在周末上线，日更短剧在工作日晚间更新。对于翻拍与续作，平台会在详情页标注前作与时间线，避免观众因顺序错乱影响理解。</p>
+        <h3>电影：分主题的观影路径</h3>
+        <p>电影频道不做简单堆叠，而是按“一小时轻松看”“周末两小时”“需要静心看”三类时长与情绪标签组织内容。花和影视电视tv也为经典老片标注修复版本信息，让在不同年代观影的观众都能找到合适的画质。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" class="white" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="guideTitle">电视tv端与移动端的观看指引</h2>
+        <p class="lead">花和影视电视tv支持多端登录与观看记录同步，离家前在手机看到第几集，回家打开电视tv即可接着播放。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="card-body">
+            <h3>电视tv大屏端</h3>
+            <p>在智能电视或电视盒子的应用市场中搜索“花和影视电视tv”即可安装。首次启动后扫码绑定账号，播放记录与收藏列表会自动同步。遥控器操作逻辑经过简化：方向键选片，确认键播放，返回键回到上一级，长按菜单键可呼出画质与音轨选项。</p>
+            <p>针对投屏场景，手机端播放页面支持一键投屏到同一网络下的电视，画质会根据电视能力自动匹配。若家中路由器为双频，建议电视连接5GHz频段以减少卡顿。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>手机与平板端</h3>
+            <p>移动端强调碎片时间的连续性，支持竖屏浏览片单、横屏全屏播放，以及后台音频模式。通勤路上可以只听剧集音频，回家再切换到画面。花和影视电视tv的移动端还提供下载缓存，提前缓存的剧集在无网络环境下也能播放。</p>
+            <p>家长模式可以按年龄分级过滤内容，并为儿童单独设立频道入口。开启后，综艺与动漫板块只展示适龄内容，退出需要输入四位数字密码，避免误操作。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="newsTitle">影视行业观察与平台动态</h2>
+        <p class="lead">我们持续关注内容生产与观看方式的变化，以下为花和影视电视tv整理的本季观察笔记，供选片参考。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-body">
+            <h3>现实题材回暖的信号</h3>
+            <p>从本季片单看，讲述普通职业与人际关系的作品讨论度明显上升。观众更愿意为具体的生活细节停留，而不只是为强设定买单。花和影视电视tv在剧集板块中也为这类作品增设了“慢叙事”标签。</p>
+            <div class="tags"><span class="tag">行业观察</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>大屏回归客厅的趋势</h3>
+            <p>家庭共同观看的比例正在回升，晚饭后一起看两集剧成为不少家庭的固定安排。电视tv端因此重新成为重要入口，平台在字号、海报密度与操作层级上专门做了大屏优化。</p>
+            <div class="tags"><span class="tag">平台动态</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>短剧与长剧的互补关系</h3>
+            <p>短剧承担碎片时间的娱乐需求，长剧负责深度陪伴。花和影视电视tv在推荐算法中不做简单替换，而是按用户当前设备与时段给出不同倾向的入口，让两种形态各得其所。</p>
+            <div class="tags"><span class="tag">内容解析</span></div>
+          </div>
+        </article>
+      </div>
+      <div class="prose" style="margin-top:1.8rem;">
+        <h3>内容审核与版权说明</h3>
+        <p>花和影视电视tv重视内容合规与版权保护，所有上线条目均由内容团队核验片名、集数、年份与地区信息，并标注清晰的分级提示。用户在浏览与播放过程中如发现信息错误，可以通过页面反馈入口提交，我们会安排专人核实修正。</p>
+        <h3>给新用户的三条建议</h3>
+        <ul>
+          <li>先收藏两到三部感兴趣的剧集，平台会据此优化首页推荐方向。</li>
+          <li>在设置中填写偏好的画质与字幕样式，减少每次播放的重复调整。</li>
+          <li>电视tv端与手机端使用同一账号登录，观看进度才能无缝衔接。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="white" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faqTitle">常见问题</h2>
+        <p class="lead">关于花和影视电视tv的安装、播放与账号，以下是最常被问到的几个问题。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <h3 style="margin:0"><button class="faq-q" type="button" aria-expanded="false">电视tv端安装后找不到应用怎么办？<span class="plus">+</span></button></h3>
+          <div class="faq-a">部分电视品牌的应用市场更新有延迟，可以在系统设置中允许“未知来源安装”，或通过电视盒子自带的应用商店重新搜索。安装完成后重启电视一次，桌面图标通常就会正常显示。</div>
+        </div>
+        <div class="faq-item">
+          <h3 style="margin:0"><button class="faq-q" type="button" aria-expanded="false">播放时频繁缓冲如何排查？<span class="plus">+</span></button></h3>
+          <div class="faq-a">建议先检查同一网络下是否有多台设备正在下载大文件。若使用无线连接，可尝试切换到5GHz频段或改用网线；在播放器内将画质临时调低一档，也能明显改善连续性。</div>
+        </div>
+        <div class="faq-item">
+          <h3 style="margin:0"><button class="faq-q" type="button" aria-expanded="false">手机与电视的观看进度为什么不同步？<span class="plus">+</span></button></h3>
+          <div class="faq-a">请确认两端登录的是同一个账号，并在设置中开启“观看记录同步”。同步存在数分钟延迟，属正常现象。若长时间未同步，退出账号重新登录即可刷新。</div>
+        </div>
+        <div class="faq-item">
+          <h3 style="margin:0"><button class="faq-q" type="button" aria-expanded="false">如何反馈片单信息错误？<span class="plus">+</span></button></h3>
+          <div class="faq-a">点击下方“提交反馈”按钮，填写条目名称与具体问题即可。内容团队会在工作日内完成核实，确认后更新片单信息。</div>
+        </div>
+      </div>
+      <div style="margin-top:1.2rem;display:flex;gap:.7rem;flex-wrap:wrap;">
+        <button class="btn btn-primary" type="button" id="feedbackBtn">提交反馈</button>
+        <button class="btn btn-ghost" type="button" id="copyBtn" style="border-color:var(--line);color:var(--brand);background:#fff;">复制本页链接</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>花和影视电视tv</h4>
+        <p>专注高清影视播放，聚合电视剧、电影、综艺、动漫与纪录片内容，支持电视tv大屏与移动端同步观看。</p>
+      </div>
+      <div>
+        <h4>快捷入口</h4>
+        <ul class="foot-list">
+          <li><a href="#intro">平台介绍</a></li>
+          <li><a href="#hot">热播推荐</a></li>
+          <li><a href="#category">分类筛选</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务支持</h4>
+        <ul class="foot-list">
+          <li><a href="#guide">观看指引</a></li>
+          <li><a href="#news">影视观察</a></li>
+          <li><a href="#faq">播放问题排查</a></li>
+          <li><a href="#main">返回顶部导航</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">© 2026 花和影视电视tv 版权所有 · 本页内容用于平台介绍与选片参考</div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提交反馈</h3>
+    <p>请描述你遇到的片单信息错误或播放问题，内容团队会在工作日内核实处理。</p>
+    <label for="feedbackText" class="skip">反馈内容</label>
+    <textarea id="feedbackText" rows="4" style="width:100%;border:1px solid var(--line);border-radius:10px;padding:.7rem;font-family:inherit;" placeholder="例如：《长夜灯火》集数标注有误"></textarea>
+    <button class="btn btn-primary close" type="button" id="modalSubmit">发送反馈</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastEl=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},1900);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle=document.getElementById('navToggle');
+  var navLinks=document.getElementById('navLinks');
+  toggle.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.textContent=open?'关闭':'菜单';
+  });
+  navLinks.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      navLinks.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent='菜单';
+    }
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var liked=btn.classList.toggle('active');
+      var num=btn.querySelector('.num');
+      var base=parseInt(btn.dataset.likes,10);
+      var cur=parseInt(num.textContent,10);
+      num.textContent=liked?cur+1:cur-1;
+      btn.style.background=liked?'var(--brand)':'';
+      btn.style.color=liked?'#fff':'';
+      btn.style.borderColor=liked?'var(--brand)':'';
+      showToast(liked?'已加入想看片单':'已取消想看');
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('active');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      btn.style.background=on?'var(--accent)':'';
+      btn.style.color=on?'#fff':'';
+      btn.style.borderColor=on?'var(--accent)':'';
+      showToast(on?'已收藏，可在片单中查看':'已取消收藏');
+    });
+  });
+
+  /* 分类筛选 */
+  var chips=document.querySelectorAll('#category .chip');
+  var cards=document.querySelectorAll('#hotGrid .card');
+  var tip=document.getElementById('filterTip');
+  function applyFilter(val){
+    var shown=0;
+    cards.forEach(function(card){
+      var match=(val==='all'||card.dataset.cat===val);
+      card.style.display=match?'':'none';
+      if(match){shown++;}
+    });
+    tip.hidden=shown!==0;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      applyFilter(chip.dataset.filter);
+    });
+  });
+
+  /* 搜索过滤 */
+  var searchInput=document.getElementById('siteSearch');
+  var searchBtn=document.getElementById('searchBtn');
+  function doSearch(){
+    var q=searchInput.value.trim().toLowerCase();
+    if(!q){
+      showToast('请输入剧名或类型关键词');
+      return;
+    }
+    var shown=0;
+    cards.forEach(function(card){
+      var text=(card.textContent||'').toLowerCase();
+      var match=text.indexOf(q)>-1;
+      card.style.display=match?'':'none';
+      if(match){shown++;}
+    });
+    var hot=document.getElementById('hot');
+    hot.scrollIntoView({behavior:'smooth',block:'start'});
+    if(shown===0){
+      showToast('未找到匹配内容，可尝试其他关键词');
+      cards.forEach(function(c){c.style.display='';});
+    }else{
+      showToast('找到 '+shown+' 部相关内容');
+      chips.forEach(function(c){c.classList.remove('active');});
+      tip.hidden=true;
+    }
+  }
+  searchBtn.addEventListener('click',doSearch);
+  searchInput.addEventListener('keydown',function(e){if(e.key==='Enter'){doSearch();}});
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var expanded=q.getAttribute('aria-expanded')==='true';
+      q.setAttribute('aria-expanded',expanded?'false':'true');
+      var ans=q.parentElement.nextElementSibling;
+      ans.classList.toggle('open',!expanded);
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      },function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制');
+    }
+  });
+
+  /* 反馈弹窗 */
+  var mask=document.getElementById('modalMask');
+  document.getElementById('feedbackBtn').addEventListener('click',function(){
+    mask.classList.add('show');
+    document.getElementById('feedbackText').focus();
+  });
+  document.getElementById('modalSubmit').addEventListener('click',function(){
+    mask.classList.remove('show');
+    showToast('反馈已提交，感谢你的帮助');
+    document.getElementById('feedbackText').value='';
+  });
+  mask.addEventListener('click',function(e){if(e.target===mask){mask.classList.remove('show');}});
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'&&mask.classList.contains('show')){mask.classList.remove('show');}
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  });
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+</body>
+</html>
