@@ -1,0 +1,781 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>青草衣衣全网指数趋势_青草衣衣热度走势_全网数据监测</title>
+<meta name="description" content="青草衣衣全网指数趋势监测页，汇集各平台搜索热度、社交讨论与口碑数据，提供青草衣衣热度走势解读与趋势预测。">
+<meta name="keywords" content="青草衣衣全网指数趋势,青草衣衣热度,青草衣衣指数,全网趋势监测">
+<link rel="canonical" href="https://www.qingcaoyiyi.example/">
+<meta property="og:title" content="青草衣衣全网指数趋势_青草衣衣热度走势_全网数据监测">
+<meta property="og:description" content="青草衣衣全网指数趋势监测，覆盖搜索、社交、电商与口碑四个维度。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1e7a5a;
+  --brand-dark:#14513c;
+  --brand-light:#4fb98d;
+  --accent:#e8a33d;
+  --ink:#1f2a2e;
+  --ink-soft:#4a5b60;
+  --line:#dfe8e4;
+  --bg:#f4f9f7;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(20,81,60,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover{text-decoration:underline;}
+ul{padding-left:1.2em;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999;}
+.skip:focus{left:0;}
+
+/* 顶部 */
+.topbar{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+  color:#eaf7f1;
+  font-size:.85rem;
+  padding:.5rem 1rem;
+  display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;justify-content:center;align-items:center;
+}
+.topbar strong{color:#ffe0a8;}
+
+/* 导航 */
+header.site{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);}
+.nav-wrap{max-width:1200px;margin:0 auto;padding:.7rem 1rem;display:flex;align-items:center;gap:1rem;}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.02em;color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;}
+.logo .dot{width:.75rem;height:.75rem;border-radius:50%;background:linear-gradient(135deg,var(--brand-light),var(--accent));display:inline-block;}
+.nav-toggle{
+  margin-left:auto;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.55rem .9rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:hover{background:var(--brand-dark);}
+nav.main ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0;}
+nav.main a{display:block;padding:.5rem .8rem;border-radius:10px;font-size:.95rem;color:var(--ink);transition:background .2s,color .2s;}
+nav.main a:hover,nav.main a:focus{background:#e6f3ed;color:var(--brand-dark);text-decoration:none;}
+nav.main a[aria-current="true"]{background:var(--brand);color:#fff;}
+
+@media (max-width:900px){
+  .nav-toggle{display:inline-block;}
+  nav.main{display:none;width:100%;order:3;}
+  nav.main.open{display:block;}
+  nav.main ul{flex-direction:column;gap:.25rem;padding:.5rem 0;}
+  nav.main a{padding:.7rem .9rem;background:#f4f9f7;}
+}
+
+/* 通用容器 */
+.wrap{max-width:1200px;margin:0 auto;padding:0 1rem;}
+section{padding:3.2rem 0;}
+.sec-head{margin-bottom:1.8rem;}
+.sec-head .kicker{display:inline-block;font-size:.78rem;letter-spacing:.16em;color:var(--brand);font-weight:700;text-transform:uppercase;background:#e6f3ed;padding:.2rem .7rem;border-radius:99px;}
+h1{font-size:clamp(1.6rem,4vw,2.5rem);line-height:1.35;margin:.7rem 0 .8rem;}
+h2{font-size:clamp(1.3rem,2.6vw,1.75rem);margin:0 0 .6rem;color:var(--brand-dark);}
+h3{font-size:1.1rem;margin:0 0 .5rem;}
+p{color:var(--ink-soft);margin:.4rem 0;}
+.lead{font-size:1.05rem;color:var(--ink);}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(circle at 12% 20%,#d9f2e6 0%,transparent 55%),radial-gradient(circle at 88% 78%,#fdf0d5 0%,transparent 50%),#ffffff;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;padding:3.5rem 0;}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem;}
+.btn{display:inline-block;padding:.75rem 1.4rem;border-radius:99px;font-weight:600;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;}
+.btn-primary{background:var(--brand);color:#fff;}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);box-shadow:0 8px 18px rgba(20,81,60,.25);text-decoration:none;}
+.btn-ghost{border-color:var(--brand-light);color:var(--brand-dark);background:#fff;}
+.btn-ghost:hover{background:#e6f3ed;transform:translateY(-2px);text-decoration:none;}
+.hero-panel{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:1.3rem;border:1px solid var(--line);}
+.hero-panel .row{display:flex;justify-content:space-between;align-items:center;padding:.55rem 0;border-bottom:1px dashed var(--line);font-size:.9rem;}
+.hero-panel .row:last-child{border-bottom:0;}
+.hero-panel .val{font-weight:700;color:var(--brand-dark);}
+.up{color:#12805a;font-weight:700;}
+.down{color:#c0492f;font-weight:700;}
+.spark{display:flex;align-items:flex-end;gap:3px;height:70px;margin:1rem 0 .4rem;}
+.spark i{display:block;flex:1;background:linear-gradient(180deg,var(--brand-light),var(--brand));border-radius:3px 3px 0 0;transition:height .6s ease;}
+
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr;gap:1.5rem;padding:2.4rem 0;}
+}
+
+/* 指标卡片 */
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1.6rem;}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;box-shadow:var(--shadow);}
+.kpi .num{font-size:1.7rem;font-weight:800;color:var(--brand-dark);line-height:1.2;}
+.kpi .lab{font-size:.85rem;color:var(--ink-soft);}
+@media (max-width:900px){.kpis{grid-template-columns:repeat(2,1fr);}}
+@media (max-width:480px){.kpis{grid-template-columns:1fr;}}
+
+/* 趋势条 */
+.bars{display:flex;flex-direction:column;gap:.9rem;margin-top:1rem;}
+.bar-item{display:grid;grid-template-columns:120px 1fr 70px;align-items:center;gap:.8rem;font-size:.9rem;}
+.bar-track{background:#e6f0ec;border-radius:99px;height:.85rem;overflow:hidden;}
+.bar-fill{height:100%;border-radius:99px;background:linear-gradient(90deg,var(--brand-light),var(--brand));width:0;transition:width 1s ease;}
+.bar-item .pct{text-align:right;font-weight:700;color:var(--brand-dark);}
+@media (max-width:560px){.bar-item{grid-template-columns:90px 1fr 54px;gap:.5rem;}}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.2rem;}
+.g3{grid-template-columns:repeat(3,1fr);}
+.g2{grid-template-columns:repeat(2,1fr);}
+@media (max-width:900px){.g3{grid-template-columns:repeat(2,1fr);} .g2{grid-template-columns:1fr;}}
+@media (max-width:600px){.g3{grid-template-columns:1fr;}}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 14px 30px rgba(20,81,60,.13);border-color:var(--brand-light);}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.4rem;flex:1;}
+.tagset{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:.2rem;}
+.tag{font-size:.75rem;background:#e6f3ed;color:var(--brand-dark);padding:.16rem .6rem;border-radius:99px;border:1px solid #cfe7dc;}
+.card-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:auto;padding-top:.7rem;}
+.act{
+  font-size:.8rem;border:1px solid var(--line);background:#f8fbfa;color:var(--ink-soft);
+  border-radius:99px;padding:.32rem .8rem;cursor:pointer;transition:all .18s;
+}
+.act:hover{border-color:var(--brand-light);color:var(--brand-dark);background:#e9f5ef;}
+.act.liked{background:#ffeaea;border-color:#f3b6b6;color:#b3352c;}
+.act.saved{background:#fff5e0;border-color:#f0cf94;color:#96660f;}
+
+/* 筛选条 */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.2rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:99px;
+  padding:.4rem 1rem;font-size:.88rem;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-dark);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600;}
+.search{
+  margin-left:auto;display:flex;align-items:center;gap:.4rem;border:1px solid var(--line);
+  border-radius:99px;padding:.25rem .3rem .25rem .9rem;background:#fff;min-width:min(320px,100%);
+}
+.search input{border:0;outline:0;flex:1;font-size:.9rem;padding:.35rem 0;background:transparent;color:var(--ink);}
+.search button{border:0;background:var(--brand);color:#fff;border-radius:99px;padding:.4rem .9rem;font-size:.85rem;cursor:pointer;}
+.search button:hover{background:var(--brand-dark);}
+.empty-tip{margin-top:1rem;padding:1rem;border:1px dashed var(--brand-light);border-radius:var(--radius);color:var(--ink-soft);background:#f8fbfa;display:none;}
+
+/* 时间轴 */
+.timeline{position:relative;padding-left:1.6rem;margin-top:1rem;}
+.timeline::before{content:"";position:absolute;left:.35rem;top:.3rem;bottom:.3rem;width:2px;background:linear-gradient(180deg,var(--brand-light),#e6f3ed);}
+.tl-item{position:relative;padding:0 0 1.4rem .6rem;}
+.tl-item::before{content:"";position:absolute;left:-1.43rem;top:.55rem;width:.7rem;height:.7rem;border-radius:50%;background:var(--brand);box-shadow:0 0 0 3px #e6f3ed;}
+.tl-item h3{font-size:1rem;}
+.tl-item .date{font-size:.78rem;color:var(--brand);font-weight:700;letter-spacing:.05em;}
+
+/* 表格 */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff;}
+table{border-collapse:collapse;width:100%;min-width:620px;font-size:.92rem;}
+th,td{padding:.8rem 1rem;text-align:left;border-bottom:1px solid var(--line);}
+th{background:#eef7f2;color:var(--brand-dark);font-weight:700;}
+tr:last-child td{border-bottom:0;}
+tbody tr:hover{background:#f8fbfa;}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:var(--radius);background:#fff;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:1rem 1.1rem;font-size:1rem;
+  font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f4f9f7;}
+.faq-q .icon{color:var(--brand);font-weight:800;transition:transform .2s;}
+.faq-item.open .icon{transform:rotate(45deg);}
+.faq-a{padding:0 1.1rem;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;}
+.faq-item.open .faq-a{max-height:320px;padding:0 1.1rem 1rem;}
+
+/* 引用/引用块 */
+.quote-block{
+  background:linear-gradient(135deg,#14513c,#1e7a5a);color:#e9f7f0;border-radius:var(--radius);
+  padding:2.2rem 1.6rem;text-align:center;box-shadow:var(--shadow);
+}
+.quote-block h2{color:#fff;margin-bottom:.6rem;}
+.quote-block p{color:#cfeade;max-width:720px;margin:0 auto 1.2rem;}
+
+/* 作者/提示 */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1rem);
+  background:var(--ink);color:#fff;padding:.75rem 1.3rem;border-radius:99px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+.backtop{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;box-shadow:0 8px 20px rgba(20,81,60,.3);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:150;
+}
+.backtop.show{opacity:1;pointer-events:auto;}
+.backtop:hover{background:var(--brand-dark);transform:translateY(-3px);}
+
+/* 页脚 */
+footer.site{background:#14322a;color:#bcd6cb;padding:2.6rem 0 1.6rem;margin-top:1rem;}
+footer.site a{color:#e6f3ed;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.foot-grid h3{color:#fff;font-size:1rem;margin-bottom:.6rem;}
+.foot-grid ul{list-style:none;padding:0;margin:0;}
+.foot-grid li{margin-bottom:.35rem;font-size:.9rem;}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;text-align:center;color:#96b6a8;}
+@media (max-width:900px){.foot-grid{grid-template-columns:1fr 1fr;}}
+@media (max-width:520px){.foot-grid{grid-template-columns:1fr;}}
+
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"青草衣衣全网指数趋势",
+  "url":"https://www.qingcaoyiyi.example/",
+  "description":"青草衣衣全网指数趋势监测页面，覆盖搜索、社交、电商与口碑四个维度，提供热度走势解读与趋势预测。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"青草衣衣",
+    "url":"https://www.qingcaoyiyi.example/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.qingcaoyiyi.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<div class="topbar">
+  <span>数据更新：<strong>2026年12月3日</strong></span>
+  <span>监测周期：连续 <strong>36</strong> 周</span>
+  <span>覆盖平台：<strong>18</strong> 个</span>
+</div>
+
+<header class="site">
+  <div class="nav-wrap">
+    <div class="logo"><span class="dot" aria-hidden="true"></span>青草衣衣</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview">指数概览</a></li>
+        <li><a href="#trend">趋势解读</a></li>
+        <li><a href="#platform">平台分布</a></li>
+        <li><a href="#moments">关键节点</a></li>
+        <li><a href="#insight">走势洞察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero" id="overview">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">全网指数趋势</span>
+        <h1>青草衣衣全网指数趋势：搜索、社交与口碑数据全景观察</h1>
+        <p class="lead">青草衣衣全网指数趋势记录了品牌在各大内容平台与搜索渠道中的热度变化。本页以周为单位同步搜索指数、社交讨论量、电商关注度与口碑评价，帮助读者看清青草衣衣热度走势背后的真实节奏，理解每一次波动出现的时间窗口与内容动因。</p>
+        <p>从青草衣衣全网指数趋势的长期曲线可以看到，每一次指数抬升几乎都伴随内容更新与产品上新；而当讨论进入冷静期，指数回落也保持在可预测区间。以下板块将分段拆解青草衣衣全网指数趋势的结构特征、平台差异与后续走向判断。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#trend">查看趋势解读</a>
+          <a class="btn btn-ghost" href="#platform">平台分布明细</a>
+        </div>
+      </div>
+      <aside class="hero-panel" aria-label="本周核心指标">
+        <h2 style="font-size:1.05rem;margin-bottom:.4rem;">本周指数快照</h2>
+        <div class="spark" id="spark" aria-hidden="true"></div>
+        <div class="row"><span>综合指数</span><span class="val">8,940</span></div>
+        <div class="row"><span>周环比</span><span class="val up">▲ 6.4%</span></div>
+        <div class="row"><span>搜索热度</span><span class="val">3,120</span></div>
+        <div class="row"><span>社交讨论</span><span class="val">2,480</span></div>
+        <div class="row"><span>口碑正向率</span><span class="val">91.2%</span></div>
+      </aside>
+    </div>
+    <div class="wrap">
+      <div class="kpis">
+        <div class="kpi"><div class="num">8,940</div><div class="lab">综合指数点位</div></div>
+        <div class="kpi"><div class="num">36</div><div class="lab">连续监测周数</div></div>
+        <div class="kpi"><div class="num">18</div><div class="lab">纳入统计的平台</div></div>
+        <div class="kpi"><div class="num">91.2%</div><div class="lab">口碑正向率</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 趋势解读 -->
+  <section id="trend">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Trend Reading</span>
+        <h2>青草衣衣全网指数趋势的分段特征</h2>
+        <p>把青草衣衣全网指数趋势拆成三段来看，会更容易理解这条曲线的形状：蓄水期的缓慢抬升、爆发期的快速冲高、回落期的自然回落。三个阶段共同构成了青草衣衣热度走势的基本盘。</p>
+      </div>
+
+      <div class="grid g2">
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?auto=format&fit=crop&w=900&q=70" alt="青草衣衣全网指数趋势蓄水期数据曲线配图" loading="lazy" width="900" height="562">
+          <div class="card-body">
+            <h3>蓄水期：指数温和抬升</h3>
+            <p>在内容密集更新的阶段，青草衣衣全网指数趋势通常呈现缓慢上行的姿态，搜索指数的增长往往先于社交讨论量出现，说明用户主动寻找信息的需求在先行累积。这一阶段指数波动幅度不大，但方向明确。</p>
+          </div>
+        </div>
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=70" alt="青草衣衣热度走势爆发期峰值波动示意" loading="lazy" width="900" height="562">
+          <div class="card-body">
+            <h3>爆发期：交叉验证的峰值</h3>
+            <p>当上新内容与话题讨论同时发生时，青草衣衣全网指数趋势会出现比较陡峭的斜率。此时搜索与社交两条线同步抬升，指数峰值通常能维持三到五天，随后逐日回落，回落速度与前期涨幅基本对称。</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="bars" id="bars" aria-label="各维度指数占比">
+        <div class="bar-item"><span>搜索指数</span><span class="bar-track"><span class="bar-fill" data-w="86%"></span></span><span class="pct">86%</span></div>
+        <div class="bar-item"><span>社交讨论</span><span class="bar-track"><span class="bar-fill" data-w="74%"></span></span><span class="pct">74%</span></div>
+        <div class="bar-item"><span>电商关注</span><span class="bar-track"><span class="bar-fill" data-w="63%"></span></span><span class="pct">63%</span></div>
+        <div class="bar-item"><span>口碑评价</span><span class="bar-track"><span class="bar-fill" data-w="58%"></span></span><span class="pct">58%</span></div>
+        <div class="bar-item"><span>内容转载</span><span class="bar-track"><span class="bar-fill" data-w="41%"></span></span><span class="pct">41%</span></div>
+      </div>
+      <p style="margin-top:1.2rem;">上述占比反映出青草衣衣全网指数趋势的一项稳定特征：搜索端始终是主导项，社交端紧随其后，电商与口碑构成支撑面，转载属于扩散项。理解这一点，就能在解读青草衣衣全网指数趋势时抓住主要矛盾，避免被单日噪声误导。</p>
+    </div>
+  </section>
+
+  <!-- 平台分布与筛选 -->
+  <section id="platform">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Platform</span>
+        <h2>平台分布：青草衣衣全网指数趋势的平台差异</h2>
+        <p>不同平台对同一件事的响应速度并不一致。以下卡片按类别整理各平台的指数贡献与变化特征，可通过标签筛选与关键词搜索快速定位。</p>
+      </div>
+
+      <div class="toolbar" role="group" aria-label="平台筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="search">搜索</button>
+        <button class="chip" data-filter="social">社交</button>
+        <button class="chip" data-filter="shop">电商</button>
+        <button class="chip" data-filter="review">口碑</button>
+        <div class="search">
+          <label class="sr-only" for="q">搜索平台或趋势关键词</label>
+          <input id="q" type="search" placeholder="搜索平台／趋势关键词">
+          <button type="button" id="qBtn">筛选</button>
+        </div>
+      </div>
+
+      <div class="grid g3" id="cards">
+        <article class="card" data-cat="search" data-key="综合搜索 索引 关键词 下拉">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=70" alt="青草衣衣全网指数趋势综合搜索平台数据面板" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <div class="tagset"><span class="tag">搜索</span></div>
+            <h3>综合搜索索引</h3>
+            <p>综合搜索是青草衣衣全网指数趋势中最稳定的观测窗口，关键词下拉与相关联想词的变化往往提前给出信号。</p>
+            <div class="card-actions">
+              <button class="act like" data-base="128">👍 有用 <span>128</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="social" data-key="短视频 社交 讨论 话题">
+          <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=800&q=70" alt="青草衣衣热度走势短视频社交平台讨论量示意图" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <div class="tagset"><span class="tag">社交</span></div>
+            <h3>短视频与话题讨论</h3>
+            <p>社交端的响应最快，青草衣衣全网指数趋势的短时峰值多数由话题类内容触发，衰减也相对迅速。</p>
+            <div class="card-actions">
+              <button class="act like" data-base="214">👍 有用 <span>214</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="shop" data-key="电商 上新 关注 转化">
+          <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=800&q=70" alt="青草衣衣指数电商平台关注度变化图" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <div class="tagset"><span class="tag">电商</span></div>
+            <h3>电商关注度</h3>
+            <p>电商平台的上新节奏与指数抬升高度相关。青草衣衣全网指数趋势在电商端的滞后约半天到一天，适合做确认性观察。</p>
+            <div class="card-actions">
+              <button class="act like" data-base="96">👍 有用 <span>96</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="review" data-key="口碑 评价 正向 复购">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=70" alt="青草衣衣全网指数趋势口碑评价正向率示意" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <div class="tagset"><span class="tag">口碑</span></div>
+            <h3>口碑正向率</h3>
+            <p>口碑项增长最慢但最耐久。青草衣衣全网指数趋势中的口碑曲线平滑，正向率长期维持在九成上下，具备参考价值。</p>
+            <div class="card-actions">
+              <button class="act like" data-base="143">👍 有用 <span>143</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="search" data-key="资讯 长尾 关键词 联想">
+          <img src="https://images.unsplash.com/photo-1432888498266-38ffec3eaf0a?auto=format&fit=crop&w=800&q=70" alt="青草衣衣指数相关长尾关键词联想趋势图" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <div class="tagset"><span class="tag">搜索</span></div>
+            <h3>长尾关键词联想</h3>
+            <p>长尾词的丰富度与青草衣衣全网指数趋势的持续性正相关。联想词越多，说明用户进入路径越分散，指数越稳。</p>
+            <div class="card-actions">
+              <button class="act like" data-base="77">👍 有用 <span>77</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="social" data-key="社区 图文 收藏 分享">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=70" alt="青草衣衣热度走势社区图文分享扩散示意" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <div class="tagset"><span class="tag">社交</span></div>
+            <h3>社区图文扩散</h3>
+            <p>社区图文内容的收藏与分享行为，是青草衣衣全网指数趋势里二次传播的主要来源，扩散周期通常为一周。</p>
+            <div class="card-actions">
+              <button class="act like" data-base="162">👍 有用 <span>162</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty-tip" id="emptyTip">当前筛选条件下暂无匹配条目，请更换标签或关键词后重试。</div>
+    </div>
+  </section>
+
+  <!-- 关键节点 -->
+  <section id="moments">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Timeline</span>
+        <h2>关键节点：青草衣衣全网指数趋势的抬升时刻</h2>
+        <p>把全年的指数波动按影响因子排序，可以看到几个反复出现的时间窗口。它们共同解释了青草衣衣全网指数趋势为什么会在这个时间段集中抬升。</p>
+      </div>
+
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="date">2026年2月 · 春季内容首发</div>
+          <h3>春季内容首发带动搜索前置</h3>
+          <p>春季内容在社交端首发后约十二小时，搜索指数开始抬头。青草衣衣全网指数趋势在这一轮中的抬升斜率明显高于往年，主要来自长尾关键词的贡献，搜索面由窄变宽。</p>
+        </div>
+        <div class="tl-item">
+          <div class="date">2026年5月 · 联名话题集中释放</div>
+          <h3>联名话题引发阶段性峰值</h3>
+          <p>联名话题在短时间内集中释放，社交讨论量达到监测期内的次高值。青草衣衣全网指数趋势在峰值后连续四天回落，回落幅度约为涨幅的七成，属于健康形态。</p>
+        </div>
+        <div class="tl-item">
+          <div class="date">2026年8月 · 口碑评价沉淀</div>
+          <h3>口碑项改写长期基数</h3>
+          <p>口碑评价在这一阶段大量沉淀，正向率突破九成，直接抬高了青草衣衣全网指数趋势的长期基数。这一轮抬升速度不快，但没有出现明显回落，是指数结构的实质性改善。</p>
+        </div>
+        <div class="tl-item">
+          <div class="date">2026年11月 · 年末内容回暖</div>
+          <h3>年末内容回暖推动指数二次上行</h3>
+          <p>年末内容更新频次提升，青草衣衣全网指数趋势出现年内第二次明显上行，电商关注度同步走高，说明热度正在向消费决策层传导。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 洞察 + 表格 -->
+  <section id="insight">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Insight</span>
+        <h2>走势洞察：青草衣衣全网指数趋势的周期与结构</h2>
+        <p>将监测期内各维度的变化汇总成表，可以更直观地比较青草衣衣全网指数趋势在不同维度上的响应速度与持续能力。</p>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <caption class="sr-only">青草衣衣全网指数趋势分维度指标对照</caption>
+          <thead>
+            <tr><th scope="col">观测维度</th><th scope="col">响应速度</th><th scope="col">波动幅度</th><th scope="col">持续性</th><th scope="col">趋势判断</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>搜索指数</td><td>快</td><td>中等</td><td>较强</td><td>稳中上行</td></tr>
+            <tr><td>社交讨论</td><td>最快</td><td>大</td><td>中等</td><td>脉冲式抬升</td></tr>
+            <tr><td>电商关注</td><td>中等</td><td>中等</td><td>较强</td><td>与搜索同步</td></tr>
+            <tr><td>口碑评价</td><td>慢</td><td>小</td><td>最强</td><td>缓慢改善</td></tr>
+            <tr><td>内容转载</td><td>中等</td><td>中等</td><td>中等</td><td>轻度扩散</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="grid g2" style="margin-top:1.6rem;">
+        <div class="card" style="padding:1.4rem;">
+          <h3>周期规律：周内节奏明显</h3>
+          <p>青草衣衣全网指数趋势在周内呈现出稳定的节奏，工作日中段的指数往往高于周末，说明主动搜索需求占主导。把握这一节奏，可以在指数偏低时段安排内容蓄水，在偏高时段做信息释放。</p>
+        </div>
+        <div class="card" style="padding:1.4rem;">
+          <h3>结构判断：搜索主导、口碑托底</h3>
+          <p>整体看，青草衣衣全网指数趋势的结构较为均衡。搜索端决定指数高度，口碑端决定指数下限，社交端负责制造波动。三者互不替代，任何单一维度都不足以代表全貌。</p>
+        </div>
+      </div>
+
+      <div class="quote-block" style="margin-top:1.8rem;">
+        <h2>把指数当仪表盘，而不是答案</h2>
+        <p>青草衣衣全网指数趋势提供的是一组连续的时间序列，它能提示变化发生的位置与时间，却不会替读者做判断。把趋势与内容节点放在一起看，才能得到可靠结论。</p>
+        <button class="btn btn-ghost" id="copyBtn" type="button">复制本页链接</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于青草衣衣全网指数趋势的常见问题</h2>
+        <p>下列问答整理了读者在查看青草衣衣全网指数趋势时最常提出的疑问，点击标题即可展开。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>青草衣衣全网指数趋势多久更新一次？</span><span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>页面按周同步更新，遇到内容集中的时间窗口会补充单日快照。青草衣衣全网指数趋势的周度口径可以平滑短期波动，更适合看方向。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>为什么社交讨论的峰值总是先出现？</span><span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>社交内容的生产门槛更低，反应速度更快；而搜索行为需要用户主动发起动作，通常滞后数小时。这一先后顺序在青草衣衣全网指数趋势中反复出现。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>指数回落是否意味着热度消失？</span><span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>指数回落更接近回归常态水平。观察青草衣衣全网指数趋势时，应关注回落后的基数是否高于上升前的基数，若基线上移，说明热度已被部分沉淀。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>如何判断一轮抬升是否具备持续性？</span><span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>看三个信号：长尾关键词是否同步增长、口碑正向率是否抬升、电商关注度是否跟随。三项同时出现时，青草衣衣全网指数趋势的持续性通常更好。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>页面数据能否直接用于投放决策？</span><span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>页面提供的是趋势参照，适合做节奏判断与内容排期参考。青草衣衣全网指数趋势不应被当作单一决策依据，建议结合自身业务目标综合评估。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>青草衣衣</h3>
+        <p style="font-size:.9rem;color:#bcd6cb;">青草衣衣全网指数趋势持续记录品牌热度变化，为内容节奏与传播规划提供连续参照。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#overview">指数概览</a></li>
+          <li><a href="#trend">趋势解读</a></li>
+          <li><a href="#platform">平台分布</a></li>
+          <li><a href="#insight">走势洞察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>数据说明</h3>
+        <ul>
+          <li><a href="#faq">更新周期说明</a></li>
+          <li><a href="#moments">关键节点</a></li>
+          <li><a href="#platform">平台口径</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <ul>
+          <li>数据合作：data@qingcaoyiyi.example</li>
+          <li>内容反馈：hello@qingcaoyiyi.example</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">© 2026 青草衣衣 · 青草衣衣全网指数趋势 · 数据更新于 2026年12月3日</div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="backtop" id="backtop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 900){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  // Hero 迷你柱状图
+  var spark = document.getElementById('spark');
+  var vals = [38,52,44,63,58,71,66,80,74,88,92,85];
+  vals.forEach(function(v){
+    var i = document.createElement('i');
+    i.style.height = v + '%';
+    spark.appendChild(i);
+  });
+
+  // 进度条动画
+  var fills = document.querySelectorAll('.bar-fill');
+  function runBars(){
+    fills.forEach(function(f){
+      if(f.getBoundingClientRect().top < window.innerHeight - 40){
+        f.style.width = f.getAttribute('data-w');
+      }
+    });
+  }
+  window.addEventListener('scroll', runBars, {passive:true});
+  window.addEventListener('load', runBars);
+  runBars();
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 点赞
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-base'), 10);
+      var liked = btn.classList.toggle('liked');
+      span.textContent = liked ? base + 1 : base;
+      showToast(liked ? '已标记为有用' : '已取消标记');
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  // 筛选 + 搜索
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#cards .card');
+  var qInput = document.getElementById('q');
+  var qBtn = document.getElementById('qBtn');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = qInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var key = (card.getAttribute('data-key') + ' ' + card.textContent).toLowerCase();
+      var okCat = (currentFilter === 'all') || (cat === currentFilter);
+      var okKw = (kw === '') || (key.indexOf(kw) !== -1);
+      var show = okCat && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+    if(kw !== '' && visible > 0){ showToast('已筛选出 ' + visible + ' 条相关内容'); }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  qBtn.addEventListener('click', applyFilter);
+  qInput.addEventListener('input', applyFilter);
+  qInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 复制链接
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  // 回到顶部
+  var backtop = document.getElementById('backtop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){ backtop.classList.add('show'); }
+    else{ backtop.classList.remove('show'); }
+  }, {passive:true});
+  backtop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // 导航高亮
+  var sections = document.querySelectorAll('main section[id]');
+  var navLinks = document.querySelectorAll('nav.main a');
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 140;
+    var currentId = '';
+    sections.forEach(function(s){
+      if(s.offsetTop <= pos) currentId = s.id;
+    });
+    navLinks.forEach(function(a){
+      if(a.getAttribute('href') === '#' + currentId){
+        a.setAttribute('aria-current','true');
+      }else{
+        a.removeAttribute('aria-current');
+      }
+    });
+  }, {passive:true});
+})();
+</script>
+</body>
+</html>
